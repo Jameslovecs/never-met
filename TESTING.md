@@ -1,0 +1,39 @@
+# Release verification
+
+## Automated
+
+Run `npm test` on Node 20 or newer. Six checks cover all three story graphs:
+
+- Every reachable branch ends in exactly four sections without cycles.
+- Each story has exactly two distinct reachable endings.
+- Invalid or forged saved paths are trimmed to the last valid node.
+
+Run `node --check dist/app.js` to validate application syntax.
+
+## Browser checks performed
+
+Checked the local site in the Codex in-app browser:
+
+- Home page renders original vector artwork and all three story cards.
+- Open the weather story; navigate to the decision; choose the listening branch; finish at “明天也在”.
+- Write and save a sample note, favorite the story, reload: note, favorite, progress, and ending count persist.
+- Return to the choice and take the umbrella branch: finish at “门后的位置”; ending count increases to 2/2.
+- Open the bookshelf: read story, favorite count, and private note are present.
+- Export the note: a UTF-8 text file downloads successfully.
+- Render the reader at 390 × 844 and switch to day mode: text and controls remain readable.
+
+## Repeatable release checklist
+
+1. Open the site in a fresh browser profile. All stories should start unread.
+2. Try each category filter; only matching cards should appear.
+3. Read each story to both endings; verify the counter reaches 2/2 without duplicates after reload.
+4. Navigate back and forward within a story; refresh a middle section to check resume.
+5. Save and unsave a favorite, then check bookshelf filters and empty states.
+6. Add a note including `<script>alert(1)</script>`; bookshelf should display literal text, never execute it.
+7. Export notes and open the text file; verify Chinese text is intact.
+8. Test font size, theme, keyboard focus, About dialog open/close, and Escape.
+9. Visit an invalid story hash; verify a recovery link is shown.
+10. Test narrow and wide screens. Inspect developer console for errors.
+11. Open the production URL without authentication; read a story from the published origin.
+
+Only checks actually performed are claimed above; the checklist also documents future release coverage. No cross-browser compatibility certification is implied.
