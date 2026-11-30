@@ -22,6 +22,15 @@ Checked the local site in the Codex in-app browser:
 - Export the note: a UTF-8 text file downloads successfully.
 - Render the reader at 390 × 844 and switch to day mode: text and controls remain readable.
 
+## Production verification
+
+- Public HTTPS endpoint returned HTTP 200 without cookies or authentication.
+- Public GitHub repository created under Jameslovecs with setup documentation.
+- Category filter verified against the deployed site.
+- Letter story completed through “两只鸡蛋”; next-story navigation opened the memory story.
+- Memory story completed through “很高兴认识你”.
+- Browser developer console reported no error entries during those checks.
+
 ## Repeatable release checklist
 
 1. Open the site in a fresh browser profile. All stories should start unread.

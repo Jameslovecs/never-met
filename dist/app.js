@@ -63,6 +63,7 @@ function render(scroll = true) {
 }
 window.addEventListener('hashchange',()=>render());
 document.addEventListener('click', async e=>{
+ if(e.target.closest('a.skip')){e.preventDefault();$('#main').focus();$('#main').scrollIntoView();return;}
  const b=e.target.closest('button'); if(!b)return;
  const s=currentStory();
  if(b.hasAttribute('data-about')) return $('#about').showModal();
