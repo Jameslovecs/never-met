@@ -10,26 +10,36 @@ Run `npm test` on Node 20 or newer. Six checks cover all three story graphs:
 
 Run `node --check dist/app.js` to validate application syntax.
 
-## Browser checks performed
+## Original release browser checks
 
-Checked the local site in the Codex in-app browser:
+Checked the original release in the Codex in-app browser (titles below use their English equivalents):
 
 - Home page renders original vector artwork and all three story cards.
-- Open the weather story; navigate to the decision; choose the listening branch; finish at “明天也在”.
+- Open the weather story; navigate to the decision; choose the listening branch; finish at “Here Tomorrow, Too”.
 - Write and save a sample note, favorite the story, reload: note, favorite, progress, and ending count persist.
-- Return to the choice and take the umbrella branch: finish at “门后的位置”; ending count increases to 2/2.
+- Return to the choice and take the umbrella branch: finish at “A Place Behind the Door”; ending count increases to 2/2.
 - Open the bookshelf: read story, favorite count, and private note are present.
 - Export the note: a UTF-8 text file downloads successfully.
 - Render the reader at 390 × 844 and switch to day mode: text and controls remain readable.
 
-## Production verification
+## Original release production verification
 
 - Public HTTPS endpoint returned HTTP 200 without cookies or authentication.
 - Public GitHub repository created under Jameslovecs with setup documentation.
 - Category filter verified against the deployed site.
-- Letter story completed through “两只鸡蛋”; next-story navigation opened the memory story.
-- Memory story completed through “很高兴认识你”.
+- Letter story completed through “Two Eggs”; next-story navigation opened the memory story.
+- Memory story completed through “Nice to Meet You”.
 - Browser developer console reported no error entries during those checks.
+
+## English edition checks
+
+- All authored website text, accessibility labels, stories, metadata, and source documentation scanned for remaining Chinese characters: none found. User-authored notes are preserved as written.
+- Six story graph tests and JavaScript syntax checks passed.
+- English category filtering and the letter story’s “Sent” ending verified in-browser.
+- English note saved, shown on the bookshelf, and exported as `never-met-reading-notes.txt`.
+- Existing reading progress, favorites, endings, and notes from the original edition remained available.
+- English About/privacy dialog checked, plus home, cards, and bookshelf at a 390-pixel viewport.
+- No browser console errors observed during these checks.
 
 ## Repeatable release checklist
 
@@ -39,7 +49,7 @@ Checked the local site in the Codex in-app browser:
 4. Navigate back and forward within a story; refresh a middle section to check resume.
 5. Save and unsave a favorite, then check bookshelf filters and empty states.
 6. Add a note including `<script>alert(1)</script>`; bookshelf should display literal text, never execute it.
-7. Export notes and open the text file; verify Chinese text is intact.
+7. Export notes and open the text file; verify punctuation and non-ASCII characters are intact.
 8. Test font size, theme, keyboard focus, About dialog open/close, and Escape.
 9. Visit an invalid story hash; verify a recovery link is shown.
 10. Test narrow and wide screens. Inspect developer console for errors.

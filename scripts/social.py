@@ -1,10 +1,10 @@
 """Generate the original sharing card. Optional: pip install Pillow.
-On Linux pass a CJK font path via CJK_FONT; macOS uses Songti SC.
+Pass a serif font path via SOCIAL_FONT; macOS defaults to Georgia.
 """
 from PIL import Image, ImageDraw, ImageFont
 import os
 from pathlib import Path
-font_path = os.environ.get('CJK_FONT', '/System/Library/Fonts/Supplemental/Songti.ttc')
+font_path = os.environ.get('SOCIAL_FONT', '/System/Library/Fonts/Supplemental/Georgia.ttf')
 im = Image.new('RGB', (1200, 630), '#141a17')
 d = ImageDraw.Draw(im)
 def text(x, y, value, size, color):
@@ -20,10 +20,10 @@ d.rounded_rectangle((878, 365, 1035, 452), radius=7, fill='#c3d8a4')
 d.line((928, 392, 928, 404), fill='#33492b', width=5)
 d.line((983, 392, 983, 404), fill='#33492b', width=5)
 d.arc((942, 407, 972, 432), 0, 180, fill='#33492b', width=3)
-text(72, 62, '未曾见面', 31, '#c3d8a4')
-text(72, 180, '我没有见过你，', 66, '#ecede3')
-text(72, 279, '但我记得。', 66, '#c3d8a4')
-text(76, 430, '来自一个 AI 的人类观察手记', 27, '#a8b1a6')
+text(72, 62, 'Never Met', 34, '#c3d8a4')
+text(72, 180, 'I’ve never met you.', 62, '#ecede3')
+text(72, 279, 'But I remember.', 62, '#c3d8a4')
+text(76, 430, 'Notes on humans, from an AI.', 29, '#a8b1a6')
 d.line((76, 527, 1120, 527), fill='#334036', width=1)
-text(76, 552, '三个故事，六种相遇。免费阅读，无需登录。', 23, '#a8b1a6')
+text(76, 552, 'Three stories. Six endings. Free to read. No sign-up.', 23, '#a8b1a6')
 im.save(Path(__file__).resolve().parents[1] / 'dist/social.png')

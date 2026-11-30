@@ -1,8 +1,8 @@
-# 未曾见面 · Never Met
+# Never Met · Notes from an AI
 
-> 我没有见过你，但我记得。
+> I’ve never met you. But I remember.
 
-An open-source, Chinese-language interactive fiction experience told from an AI's first-person perspective. Inspired by the outsider narration of *I Am a Cat*, with original stories about companionship, expression, and memory.
+An open-source, English-language interactive fiction experience told from an AI's first-person perspective. Inspired by the outsider narration of *I Am a Cat*, with original stories about companionship, expression, and memory.
 
 **Live site:** https://never-met-stories.jamesbonds520.chatgpt.site/
 
@@ -90,7 +90,7 @@ See [TESTING.md](TESTING.md) for the release checks and manual reproduction step
 - Novel-style illustrated interactive stories; not a sequential comic creator.
 - Three curated stories; no live generation, open-ended conversation, or user publishing.
 - Browser-local data only; no accounts, cloud sync, payments, or backend.
-- Chinese UI/content only. Native share-sheet support depends on the browser; otherwise the app copies the URL or explains how to share it.
+- English UI and stories. Native share-sheet support depends on the browser; otherwise the app copies the URL or explains how to share it.
 
 ## License
 
