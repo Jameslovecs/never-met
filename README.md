@@ -1,4 +1,4 @@
-# Never Met · Notes from an AI
+# Never Met · A journal of small encounters
 
 > I’ve never met you. But I remember.
 
@@ -10,11 +10,12 @@ An open-source, English-language interactive fiction experience told from an AI'
 
 ## What works
 
-- Three illustrated original short stories, each with two distinct endings.
+- Three original short stories, each with two distinct endings and a small still-life illustration.
+- A quiet editorial design: paper-white pages, serif typography, and an uncluttered story list.
 - Reader choices change the story; revisit the decision to discover the other ending.
 - A personal bookshelf with favorites, reading progress, and ending counts.
 - Local reading notes, automatically saved and exportable as a UTF-8 text file.
-- Dark/light reading modes and three font sizes.
+- Day/night reading modes and three font sizes. The home page and bookshelf use the light paper theme; a previously saved night-mode choice remains available in the reader.
 - Mobile layouts, keyboard-accessible controls, focus states, reduced-motion support.
 - Direct story links: `/#read/weather`, `/#read/letter`, `/#read/memory`.
 

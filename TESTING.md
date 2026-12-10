@@ -41,6 +41,15 @@ Checked the original release in the Codex in-app browser (titles below use their
 - English About/privacy dialog checked, plus home, cards, and bookshelf at a 390-pixel viewport.
 - No browser console errors observed during these checks.
 
+## Paper design checks (December 9, 2026)
+
+- Desktop and 390-pixel mobile layouts visually checked in Chrome; the mobile document width matches the viewport without horizontal overflow.
+- Original story graph tests and application syntax checks passed; stories and node IDs are unchanged.
+- Saved a story from the list, completed the memory story through “A Note in Her Pocket”, wrote a note, and reloaded: bookmark, ending, note, and night-mode choice persisted.
+- Bookshelf and Saved filter display the story and note correctly; the bookshelf returns to the light paper theme even when night reading is enabled.
+- Browser console had no errors during these checks.
+- Robot artwork and icon replaced with original still-life drawings and a typographic mark. Homepage and share metadata use the quieter journal presentation; the fictional AI premise remains in the stories and About text.
+
 ## Repeatable release checklist
 
 1. Open the site in a fresh browser profile. All stories should start unread.
